@@ -1,0 +1,3 @@
+John Doe - Software Engineer
+5 years experience in Python, machine learning, scikit-learn, FastAPI, and AWS deployment.
+Built REST APIs and worked with Docker and PostgreSQL.

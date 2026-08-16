@@ -1,0 +1,7 @@
+Job Title: Backend / ML Engineer
+
+We are looking for a Software Engineer with strong experience in Python,
+machine learning (scikit-learn or TensorFlow), and building REST APIs with
+FastAPI or Flask. Experience with cloud platforms (AWS or GCP), Docker, and
+SQL databases (PostgreSQL) is a strong plus. 3+ years of professional
+experience preferred. Good communication and agile teamwork skills required.

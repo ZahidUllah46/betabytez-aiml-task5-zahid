@@ -1,0 +1,2 @@
+Jane Smith - Backend Developer
+2 years experience with Java, Spring Boot, MySQL, and basic Git usage.
