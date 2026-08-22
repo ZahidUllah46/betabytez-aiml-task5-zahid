@@ -173,9 +173,7 @@ Replace generate_summary() in backend/scorer.py with an API call that sends the 
 Store the API key as an environment variable (OPENAI_API_KEY etc.) — never commit it to GitHub.
 Add the relevant SDK to backend/requirements.txt.
 9. Tech Stack
-
 Python · Sentence-Transformers · scikit-learn (TF-IDF fallback) · FastAPI · Streamlit · pypdf · python-docx · Matplotlib · Pandas
 
 10. Author
-
 BetaBytez Summer Internship 2026 — AI/ML Track — Capstone Project
